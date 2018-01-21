@@ -1,0 +1,18 @@
+## Current Supporter
+Solarkraftwerkgemeinschaft Seuzach
+Energiewende-Genossenschaft Region Winterthur
+Solarspar
+
+## Local Community
+Seuzach
+
+## Power Provider
+EKZ
+
+## Next wanted Future Supporter
+ZHAW - Zürcher Hochschule für Angewandte Wissenschaft 
+
+## Possible Future Supporter
+Bundesamt für Energie
+Tesla
+Post
