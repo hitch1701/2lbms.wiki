@@ -30,6 +30,8 @@ Inverter, battery, cluster, charging system, suppling system Current: min, max, 
 Standarts:OpenADR
 
 ### Pick-up words, surrounding ongoing: 
+see also [Interfaces](https://github.com/hitch1701/2lbms/wiki/Glossary)
+
 [batteryuniversity.com](http://batteryuniversity.com/learn/article/bu_003_dedication )
 
 [greentechmedia.com](https://www.greentechmedia.com/articles/read/bmw-and-pge-prove-electric-vehicles-can-be-a-valuable-grid-resource#gs.nJT9etQ ) (Olivine scheduling, CAISO, "i ChargeForward"- BMW)OASIS, 
