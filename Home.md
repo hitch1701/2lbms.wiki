@@ -15,7 +15,7 @@ Current project idea is to have the 2lbms for a public outdoor swimming pool ope
 [Preise EKZ 2018](https://github.com/hitch1701/2lbms/blob/master/Elektrizitätstarife-Geschaeftskunden-2018-EKZ.pdf)
 
 ### Entities: 
-Battery, battery cluster, battery system, inverter, sensors, cooling/heating systems charging system, supplying system, software, hardware, technical surrounding, contract, regulations.
+Battery, battery cluster, battery system, inverter, sensors, cooling/heating systems charging system, supplying system Solarpanels around 200 kWp, software, hardware, technical surrounding, contract, regulations.
 
 See also [Interfaces](https://github.com/hitch1701/2lbms/wiki/Interfaces)
 
