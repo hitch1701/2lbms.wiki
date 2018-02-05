@@ -6,7 +6,7 @@
 ## Local Community
 * [Seuzach](http://www.seuzach.ch)
 
-## Power Provider, Possible Investors
+## Power Provider, possible Investors
 * [EKZ](https://www.ekz.ch/de/ueber-ekz.html)
 * [Energie 360](https://www.energie360.ch/de/)
 * [Post](https://www.post.ch)
