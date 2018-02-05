@@ -10,7 +10,7 @@ Current project idea is to have the 2lbms for a public outdoor swimming pool ope
 
 [Auswertung von 4 Tag/Nacht Zyklen](https://github.com/hitch1701/2lbms/blob/master/Auswertungsergebnis.pdf)
 
-[Auswertung von 7 Jahrszyklen (Excel xlsx) - nur letze drei nach Umbau und relevant](https://github.com/hitch1701/2lbms/blob/master/Zaehlerstand-Badi.xlsx)
+[Auswertung von 7 Jahrszyklen (Excel xlsx) - nur letze drei nach Umbau relevant](https://github.com/hitch1701/2lbms/blob/master/Zaehlerstand-Badi.xlsx)
 
 [Preise EKZ 2018](https://github.com/hitch1701/2lbms/blob/master/Elektrizitätstarife-Geschaeftskunden-2018-EKZ.pdf)
 
