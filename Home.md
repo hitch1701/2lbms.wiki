@@ -9,6 +9,8 @@ We want to reduce the cost for the BMS or have a bigger System.
 Current project idea is to have the 2lbms for a public outdoor swimming pool open in summertimes. Solar panels generating the power, Swimming pool uses this power, batteries needed for overnight in summertime and over month in winter. Summer duration / swimmingpool open 4.5 month - power for about 60 households needed - and in winter swimmingpool close for 7.5 month - power for about 3 households needed.
 
 [Auswertung von 4 Tag/Nacht Zyklen](https://github.com/hitch1701/2lbms/blob/master/Auswertungsergebnis.pdf)
+[Auswertung von Jahrs Zyklen](https://github.com/hitch1701/2lbms/blob/master/Zaehlerstand-Badi.xlsx)
+[Preise EKZ 2018](https://github.com/hitch1701/2lbms/blob/master/Elektrizitätstarife-Geschaeftskunden-2018-EKZ.pdf)
 
 ### Entities: 
 Battery, battery cluster, battery system, inverter, sensors, cooling/heating systems charging system, supplying system, software, hardware, technical surrounding, contract, regulations.
