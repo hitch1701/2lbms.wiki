@@ -10,7 +10,8 @@ Current project idea is to have the 2lbms for a public outdoor swimming pool ope
 
 ### Entities: 
 Battery, battery cluster, battery system, inverter, sensors, cooling/heating systems charging system, supplying system, software, hardware, technical surrounding, contract, regulations.
-See [Interfaces](https://github.com/hitch1701/2lbms/wiki/Interfaces)
+
+See also [Interfaces](https://github.com/hitch1701/2lbms/wiki/Interfaces)
 
 ### Battery: 
 capacity, profile, type, age, cycle Limits: low, high Temperature: best, high, low Status: Failure, charging, supplying, temperatur off, charge off
