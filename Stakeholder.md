@@ -6,8 +6,10 @@
 ## Local Community
 * [Seuzach](http://www.seuzach.ch)
 
-## Power Provider
+## Power Provider, Possible Investors
 * [EKZ](https://www.ekz.ch/de/ueber-ekz.html)
+* [Energie 360](https://www.energie360.ch/de/)
+* [Post](https://www.post.ch)
 
 ## Next wanted Future Supporter
 * [ZHAW - Zürcher Hochschule für Angewandte Wissenschaft](http://www.zhaw.ch)
@@ -15,4 +17,5 @@
 ## Possible Future Supporter
 * [Bundesamt für Energie](http://www.bfe.admin.ch)
 * [Tesla](https://www.tesla.com)
-* [Post](https://www.post.ch)
+* [Kyburz](https://kyburz-switzerland.ch)
+* [Sun2Wheel](http://www.sun2wheel.com/de/)
