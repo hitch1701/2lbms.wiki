@@ -13,6 +13,7 @@
 
 ## Next wanted Future Supporter
 * [ZHAW - Zürcher Hochschule für Angewandte Wissenschaft](http://www.zhaw.ch)
+* [Energie 360](https://www.energie360.ch/de/)
 
 ## Possible Future Supporter
 * [Bundesamt für Energie](http://www.bfe.admin.ch)
