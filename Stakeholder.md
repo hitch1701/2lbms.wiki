@@ -8,7 +8,6 @@
 
 ## Power Provider, possible Investors
 * [EKZ](https://www.ekz.ch/de/ueber-ekz.html)
-* [Energie 360](https://www.energie360.ch/de/)
 * [Post](https://www.post.ch)
 
 ## Next wanted Future Supporter
@@ -20,3 +19,6 @@
 * [Tesla](https://www.tesla.com)
 * [Kyburz](https://kyburz-switzerland.ch)
 * [Sun2Wheel](http://www.sun2wheel.com/de/)
+
+## Keep informed
+* [Energie 360](https://www.energie360.ch/de/)
