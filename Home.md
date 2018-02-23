@@ -39,7 +39,7 @@ Standarts:OpenADR
 see also [Interfaces](https://github.com/hitch1701/2lbms/wiki/Glossary)
 
 [batteryuniversity.com](http://batteryuniversity.com/learn/article/bu_003_dedication )
-
+[ekz grossbatterie](https://www.ekz.ch/blue/de/innovation/2017/megabatterie.html)
 [greentechmedia.com](https://www.greentechmedia.com/articles/read/bmw-and-pge-prove-electric-vehicles-can-be-a-valuable-grid-resource#gs.nJT9etQ ) (Olivine scheduling, CAISO, "i ChargeForward"- BMW)OASIS, 
 
 UCA, NAESB (North American Energy Standards Board), 
