@@ -7,7 +7,7 @@ Read first - to get the right mind set (German): [bfe.admin.ch](http://www.bfe.a
 We want to reduce the cost for the BMS or have a bigger System.
 
 Current project idea is to have the 2lbms for a public outdoor swimming pool open in summertimes. Solar panels generating the power, Swimming pool uses this power, batteries needed for overnight in summertime and over month in winter. Summer duration / swimmingpool open 4.5 month - power for about 60 households needed - and in winter swimmingpool close for 7.5 month - power for about 3 households needed.
-Battery size: 150 Wh up to 1.5 MWh
+Battery size: 150 kWh up to 1.5 MWh
 
 [Auswertung von 4 Tag/Nacht Zyklen](https://github.com/hitch1701/2lbms/blob/master/Auswertungsergebnis.pdf)
 
