@@ -11,7 +11,6 @@
 * [Post](https://www.post.ch)
 
 ## Next wanted Future Supporter
-* [The Mobility House](http://www.mobilityhouse.com/de/stationaere-energiespeicher/)
 
 ## Possible Future Supporter
 * [Bundesamt für Energie](http://www.bfe.admin.ch)
